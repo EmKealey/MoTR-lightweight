@@ -35,7 +35,19 @@ const urlParams = new URLSearchParams(window.location.search);
 
 <template>
   <Experiment title="Mouse tracking for Reading -- Daisy Chaining" translate="no">
+    <Screen>
+      <Screen title = "Next Task" class="instructions">
+      <p> Please click on the link below to be redirected to the next task: </p>
 
+      <a 
+  :href="'https://emkealey.github.io/MoTR-lightweight/multilingual_motr/daisy/?prolificID2=' + pid"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  click here
+</a>
+    </Screen>
+    
     <Screen title="Confirm your Participant ID" class="instructions">
       <p>Welcome to the experiment! Hi Please confirm your Participant ID is accurate below: </p>
    
@@ -114,6 +126,7 @@ const urlParams = new URLSearchParams(window.location.search);
             <input type="hidden" class="condition_id" :value="trial.condition_id">
             <input type="hidden" class="list" :value="trial.group">
             <input type="hidden" class="question_type" :value="trial.question_type">
+            <input type="hidden" class="pid" :value= pid >
           </form>
           <div class="oval-cursor"></div>
           <template>

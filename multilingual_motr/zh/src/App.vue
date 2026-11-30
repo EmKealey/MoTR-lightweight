@@ -19,7 +19,7 @@ const params = new URLSearchParams(window.location.search)  // create a function
 <template>
   <Experiment title="Mouse tracking for Reading" translate="no">
 
-    <Screen :title="'welcome'" class="instructions" :validations="{
+    <Screen :title="'Reading Task'" class="instructions" :validations="{
         Confirmation: {
           minLength: $magpie.v.minLength(2)
         }
@@ -28,7 +28,7 @@ const params = new URLSearchParams(window.location.search)  // create a function
         <div style="width: 90%; margin: auto;">
 
         <div style="background-color: lightgrey; padding: 10px;">
-          <b>Information About this study </b>
+          <b> The Reading Task </b>
         </div>
 <screen>
       <p> Welcome to the reading portion of the experiment! Please confirm your Participant ID is accurate below: </p>
@@ -46,7 +46,7 @@ const params = new URLSearchParams(window.location.search)  // create a function
             $magpie.measurements.Confirmation&&
             !$magpie.validateMeasurements.Confirmation.$invalid
             ">
-          <br> By clicking on the button below you consent to participating in this study: (Thanks!) <br><br>
+          <br> Click on the button below to continue to the instructions for the task <br><br>
           <br />
           <button 
             @click="$magpie.addExpData({ pid: pid }); $magpie.nextScreen()">
@@ -134,7 +134,7 @@ const params = new URLSearchParams(window.location.search)  // create a function
 
     
     <Screen :title="'Practice Session is over'" class="instructions">
-      <p>You have completed the training! Now you can proceed to the main study. </p>
+      <p>You have completed the training trials! Now you can proceed to the main study. </p>
       <p>Please click the button below to begin.</p> 
       <button style="transform: translate(-50%, -50%)" @click=" $magpie.nextScreen()">
             Advance / Continue
