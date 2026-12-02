@@ -72,7 +72,7 @@ const params = new URLSearchParams(window.location.search)  // create a function
 <video width="100%" height="auto" controls src=video/MoTRDemo.mov autoplay @ended="$magpie.nextSlide()"> </video>
             </screen>
             <screen>
-        <p>Let’s get started! First, you will see a few practice trials to familiarize yourself with the task. Click 'start' below to begin:</p> 
+        <p>Let’s get started! I need a new change. First, you will see a few practice trials to familiarize yourself with the task. Click 'start' below to begin:</p> 
 
         </screen>
       </div>
