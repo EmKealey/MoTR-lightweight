@@ -1,0 +1,4 @@
+experiment	experiment_id	condition	condition_id	item_id	text	question	response_true	response_distractor1	response_distractor2
+provo	2	real	1	1	"Postbudet stivnet til borte ved porten da en stor hund komm mot ham i full fart."	Who did the dog come at?	"The father"	"The postman"	"The girl"
+provo	2	real	1	1	"Vekteren gransket opptakene på nytt fordi {ei/en} svart veske vakte mistanke ved inngangen samme kveld ka;lsjdf;ljlasdflkdjsad;lfaj;dsalkjfas;ldkjf"	Who did the dog come at?	"The father"	"The postman"	"The girl"
+provo	2	real	1	1	"Vekteren gransket opptakene på nytt fordi {ei/en} svart veske vakte mistanke ved inngangen samme kveld"	Who did the dog come at?	"The father"	"The postman"	"The girl"
