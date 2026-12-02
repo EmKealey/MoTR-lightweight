@@ -13,8 +13,6 @@ jobs:
       matrix:
         folder:
           - multilingual_motr/zh/
-          - multilingual_motr/demo-provo/
-          - multilingual_motr/daisy/
 
     runs-on: ubuntu-latest
     steps:
